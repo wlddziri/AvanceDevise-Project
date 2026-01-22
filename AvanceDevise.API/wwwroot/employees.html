@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees - Avance Devise</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Avance Devise System</div>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="employees.html" class="active">Personnel</a>
+            <a href="data-entry.html">Data Entry</a>
+            <a href="calculation.html">Calculations</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="page-header">
+            <h2>Personnel Management</h2>
+        </div>
+
+        <div class="card">
+            <h3>Add New Crew Member</h3>
+            <form onsubmit="addEmployee(event)" style="margin-top: 20px;">
+                <div>
+                    <label>Matricule</label>
+                    <input type="text" name="matricule" placeholder="e.g., 12345" required maxlength="5">
+                </div>
+                <div>
+                    <label>Function</label>
+                    <select name="fonction">
+                        <option value="PNC">PNC (Commercial Crew)</option>
+                        <option value="PNT">PNT (Technical Crew/Pilot)</option>
+                    </select>
+                </div>
+                <div>
+                    <label>First Name</label>
+                    <input type="text" name="prenom" required>
+                </div>
+                <div>
+                    <label>Last Name</label>
+                    <input type="text" name="nom" required>
+                </div>
+                <div>
+                    <label>Base Station</label>
+                    <select name="base">
+                        <option value="TUN">Tunis (TUN)</option>
+                        <option value="DJE">Djerba (DJE)</option>
+                        <option value="MIR">Monastir (MIR)</option>
+                    </select>
+                </div>
+                <button type="submit">Register Employee</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h3>Registered Personnel</h3>
+            <div class="table-container">
+                <table id="employeesTable">
+                    <thead>
+                        <tr>
+                            <th>Matricule</th>
+                            <th>Full Name</th>
+                            <th>Function</th>
+                            <th>Base</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+    <script>fetchEmployees();</script>
+</body>
+
+</html>

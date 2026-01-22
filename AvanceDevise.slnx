@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AvanceDevise.API/AvanceDevise.API.csproj" />
+  <Project Path="AvanceDevise.Core/AvanceDevise.Core.csproj" />
+  <Project Path="AvanceDevise.Infrastructure/AvanceDevise.Infrastructure.csproj" />
+</Solution>
